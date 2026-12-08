@@ -1,0 +1,35 @@
+# Java / Maven
+backend/target/
+*.class
+*.jar
+*.war
+backend/build-output.txt
+
+# Node / Vite
+frontend-modern/node_modules/
+frontend-modern/dist/
+frontend-modern/.vite/
+npm-debug.log*
+
+# Local uploads and generated user data
+/uploads/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.properties
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
